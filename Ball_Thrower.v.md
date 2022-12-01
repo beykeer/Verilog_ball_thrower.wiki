@@ -1,0 +1,1 @@
+Ball_Thrower is the top level function of the simulator.
