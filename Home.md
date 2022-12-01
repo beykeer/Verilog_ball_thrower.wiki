@@ -4,7 +4,7 @@ Welcome to the Ball Thrower wiki!
 
 This is a project for ECE 287 at Miami University, done by Evan Beyke and Megan Fanok.
 
-The main goal of this project was the integrate our mechanical engineering and physics backgrounds with a coded game. In physics, one of the first things you learn is a projection problem where a ball is thrown at X velocity and Y angle. The projection of the ball, calculating for gravity bringing the ball back down, is then created. We wanted to create a game that uses these equations, but instead of calculating, the user will make adjustments to the angle and velocity and experimentally aim for a target projection. 
+The main goal of this project was the integrate our mechanical engineering and physics backgrounds with a coded simulation. In physics, one of the first things you learn is a projection problem where a ball is thrown at X velocity and Y angle. The projection of the ball, calculating for gravity bringing the ball back down, is then created. We wanted to create a game that uses these equations, but instead of calculating, the user will make adjustments to the angle and velocity and experimentally aim for a target projection. 
 
-Our report explains how this game was designed and achieved.
+Our report explains how this simulation was designed and achieved.
 
