@@ -2,10 +2,10 @@ This simulator is broken into several Verilog files that make up the simulation 
 # Ball_Thrower.v
 Ball_Thrower is the top-level function of the simulator.
 # Angle_Power.v
-Angle_Power is the code that allows the user to adjust the angle of the throw and the velocity of the throw. The angle can be adjusted in 5-degree increments starting at 5 degrees to 85 degrees. The velocity can be adjusted in increments of 5 m/s starting at 5 m/s and going up to 30 m/s.  
+Angle_Power is the code that allows the user to adjust the angle of the throw and the velocity of the throw. The angle can be adjusted in 5-degree increments starting at 5 degrees to 85 degrees. The velocity can be adjusted in increments of 5 m/s starting at 5 m/s and going up to 30 m/s. It works by taking the user input and defining an increase or decrease in the velocity and angle. As the angle is changed it can be seen with a block that moves accordingly, visually showing the user what angle they are at. As the velocity is changed the bar that demonstrates the angle, will get longer or shorter depending on the input to show the magnitude of the velocity.
 # VGA_Controller.v
-VGA_Controller sets up the VGA for the display.
+VGA_Controller sets up the VGA for the display. The code used for the VGA controller is from another student who made a snake game. This can be found at ( https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog ). The VGA controller defines an x and y length which runs through the defined pixels to create the visual on the screen for the simulator
 # ball.v
-ball. 
+ball is used to define the ball's display in the simulator. 
 # switch_clock.v
-switch_clock
+switch_clock is used to define how fast the player and blocks are updating when the simulation is running. 
