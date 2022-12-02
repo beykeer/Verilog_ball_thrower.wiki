@@ -1,1 +1,1 @@
-iushdouwod
+The first issue that we ran into was with the scaling for the VGA. The size of the ball and the scale of the target and guiding block were too large to begin, making the game unplayable at high velocities and angles. Because of this, some recalculating needed to be done to scale the pixels appropriately. 
