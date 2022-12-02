@@ -8,4 +8,4 @@ VGA_Controller sets up the VGA for the display. The code used for the VGA contro
 # ball.v
 ball is used to define the ball's display in the simulator. 
 # switch_clock.v
-switch_clock is used to define how fast the player and blocks are updating when the simulation is running. 
+switch_clock is used to define how fast the player and blocks are updating when the simulation is running. We referenced a design from the Verilogrunner game which they called clock converter. Our design uses a few different variables. Their code can be found here: https://github.com/gaem-mu/verilogRunner/blob/master/clock_converter.v 
