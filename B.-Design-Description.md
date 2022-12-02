@@ -9,3 +9,5 @@ VGA_Controller sets up the VGA for the display. The code used for the VGA contro
 Ball is used to define the ball's display in the simulator. 
 # switch_clock.v
 Switch_clock is used to define how fast the player and blocks are updating when the simulation is running. We referenced a design from the Verilogrunner game which they called clock converter. Our design uses a few different variables. Their code can be found here: https://github.com/gaem-mu/verilogRunner/blob/master/clock_converter.v 
+# Look_up.v
+Look_up is the module that contains our look-up table. Since Verilog cannot compute sine and cosine, a look-up table was created to take the Velocity and Angle and solve for the velocity in the x and the velocity in the y which are then used to calculate the projectile simulation. The table is built using a case statement for each combination of velocity and angle. 
