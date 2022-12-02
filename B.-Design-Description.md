@@ -7,3 +7,5 @@ Angle_Power is the code that allows the user to adjust the angle of the throw an
 VGA_Controller sets up the VGA for the display.
 # ball.v
 ball. 
+# switch_clock.v
+switch_clock
