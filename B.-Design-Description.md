@@ -6,7 +6,7 @@ Angle_power is the code that allows the user to adjust the angle of the throw an
 # VGA_Controller.v
 VGA_Controller sets up the VGA for the display. The code used for the VGA controller is from another student who made a snake game. This can be found at ( https://github.com/mohamedAlmorsi/snake-game-FPGA-Verilog ). The VGA controller defines an x and y length which runs through the defined pixels to create the visual on the screen for the simulator
 # ball.v
-Ball is used to define the ball's display in the simulator. 
+Ball is used to define the ball's display in the simulator. Inside this module is the code to 
 # switch_clock.v
 Switch_clock is used to define how fast the player and blocks are updating when the simulation is running. We referenced a design from the Verilogrunner game which they called clock converter. Our design uses a few different variables. Their code can be found here: https://github.com/gaem-mu/verilogRunner/blob/master/clock_converter.v 
 # Look_up.v
