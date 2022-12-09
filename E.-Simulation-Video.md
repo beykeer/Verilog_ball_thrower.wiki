@@ -1,1 +1,1 @@
-A video showing the code in use can be found at https://youtu.be/2_aSujqscNY 
+A video showing the code in use can be found at https://youtu.be/2_aSujqscNY which shows the changing of the velocity and angle. A successful test of the code can be found here https://youtu.be/RL4Qk0nW7WE  
